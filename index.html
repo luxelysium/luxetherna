@@ -8,18 +8,27 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <title>Lux Etherna — Socials</title>
+  <title>Lux Etherna — Art Director &amp; Visual Artist</title>
+  <meta name="description" content="LUX is a multidisciplinary art director and visual artist based in Istanbul, Türkiye, working across graphic design, illustration, 3D art, and motion.">
   <style>
     @font-face { font-family: Montserrat; src: url("Montserrat-Black.ttf"); font-weight: 900; font-display: swap }
     * { box-sizing: border-box }
     body { margin: 0; background: #000; color: white; font-family: Arial, sans-serif }
-    main {
+    .hero {
       width: min(84%, 1320px); margin: auto; min-height: 100vh; min-height: 100svh;
       display: grid; grid-template-columns: 1fr 1fr; align-items: center;
       gap: min(7vw, 110px); padding: 64px 0;
     }
     .logo { width: 100%; display: block; transform: scale(1.18) }
-    h1 { font: 900 clamp(2rem, 5.4vw, 5.4rem)/1 Montserrat, sans-serif; letter-spacing: -.015em; margin: 0 0 .55em }
+    h1, h2 { font: 900 clamp(2rem, 5.4vw, 5.4rem)/1 Montserrat, sans-serif; letter-spacing: -.015em; margin: 0 }
+    .jump { display: inline-flex; gap: .6em; align-items: center; min-height: 44px; margin: .5em 0 1em; color: #ccc; text-decoration: none; font-size: clamp(16px, 1.25vw, 20px) }
+    .jump:hover { color: white }
+    .jump svg { width: 1em; height: 1em; stroke: currentColor; stroke-width: 1.7; fill: none }
+    .bio { width: min(84%, 1320px); margin: auto; border-top: 1px solid #373737; padding: clamp(56px,8vw,128px) 0; display: grid; grid-template-columns: 2fr 3fr; gap: 6vw }
+    h2 { font-size: clamp(2.4rem, 4vw, 4rem) }
+    .bio p { margin: 0 0 1.25em; font-size: clamp(17px, 1.35vw, 22px); line-height: 1.6; color: #c2c2c2; max-width: 62ch }
+    .bio p:first-child { font-size: clamp(21px, 1.85vw, 30px); line-height: 1.35; color: white; letter-spacing: -.02em }
+    .bio p:last-child { margin: 1.8em 0 0; font-family: Montserrat, sans-serif; font-weight: 900; color: white }
     .handle { margin-left: auto; font-size: .75em; color: #aaa; letter-spacing: 0 }
     .tiktok:is(:hover,:focus-visible) svg:first-child { filter: drop-shadow(-2px -1px #25f4ee) drop-shadow(2px 1px #fe2c55) }
     .youtube:is(:hover,:focus-visible) svg:first-child { color: #ff0033 }
@@ -42,7 +51,9 @@
       a:is(:hover,:focus-visible) .arrow { transform: translate(3px,-3px) }
     }
     @media (max-width: 760px) {
-      main { grid-template-columns: 100%; width: min(86%, 470px); align-content: center; padding: 42px 0; gap: 34px }
+      .hero, .bio { grid-template-columns: 100%; width: min(86%, 470px); align-content: center; padding: 42px 0; gap: 34px }
+      .hero section { text-align: center }
+      .jump { margin: 4px 0 10px }
       .logo { width: min(78%, 36svh); justify-self: center }
       h1 { text-align: center; font-size: min(12vw, 65px) }
       .profile { font-size: clamp(15px, 4.6vw, 20px) }
@@ -51,9 +62,11 @@
 </head>
 <body>
   <main>
+   <div class="hero" id="top">
     <img class="logo" src="lux.png" alt="">
     <section>
       <h1>Lux Etherna</h1>
+      <a class="jump" href="#about">About Me <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8"/></svg></a>
       <nav aria-label="Socials">
         <a class="profile tiktok" href="https://www.tiktok.com/@lux.etherna" target="_blank" rel="me noopener noreferrer">
           <svg aria-hidden="true" viewBox="0 0 24 24">
@@ -106,6 +119,17 @@
         </a>
       </nav>
     </section>
+   </div>
+   <section class="bio" id="about" aria-labelledby="bio-title">
+     <h2 id="bio-title">About Me</h2>
+     <div>
+       <p>I’m LUX, a multidisciplinary art director and visual artist based in Istanbul, Türkiye.</p>
+       <p>My work moves between graphic design, illustration, 3D art, and motion. I’m fascinated by the relationship between the organic and the mechanical, the familiar and the surreal, and the possibilities that emerge when different disciplines come together.</p>
+       <p>Curiosity drives my creative process. I experiment with emerging technologies, build my own tools, and explore new ways of bringing ideas to life. Sometimes it starts with a sketch on paper, sometimes with a few lines of code.</p>
+       <p>Through both commissioned work and personal projects, I aim to create distinctive visual worlds that spark curiosity and stay with people long after the first impression.</p>
+       <p>Always exploring. Always making.</p>
+     </div>
+   </section>
   </main>
 </body>
 </html>
